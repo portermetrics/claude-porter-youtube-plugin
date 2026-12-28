@@ -1,0 +1,28 @@
+{
+  "name": "porter-youtube",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-youtube",
+      "displayName": "YouTube Insights by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Use YouTube channel analytics to identify which videos attract subscribers. Compare views, watch time and subscribers gained by video.",
+      "category": "marketing",
+      "tags": [
+        "youtube",
+        "youtube-analytics",
+        "watch-time",
+        "subscribers",
+        "channel-analytics",
+        "video-analytics"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-youtube-plugin"
+    }
+  ]
+}

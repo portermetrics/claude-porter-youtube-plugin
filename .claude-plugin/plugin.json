@@ -1,0 +1,28 @@
+{
+  "name": "porter-youtube",
+  "displayName": "YouTube Insights by Porter Metrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Proprietary",
+  "description": "Use YouTube channel analytics to identify which videos attract subscribers. Compare views, watch time and subscribers gained by video.",
+  "author": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com",
+    "email": "support@portermetrics.com"
+  },
+  "homepage": "https://mcp.portermetrics.com/install",
+  "repository": "https://github.com/portermetrics/claude-porter-youtube-plugin",
+  "keywords": [
+    "youtube",
+    "youtube-analytics",
+    "watch-time",
+    "subscribers",
+    "channel-analytics",
+    "video-analytics",
+    "subscribers-gained"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
+}
