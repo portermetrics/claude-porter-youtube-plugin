@@ -22,7 +22,8 @@
         "video-analytics"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-youtube-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-youtube-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
