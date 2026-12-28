@@ -4,23 +4,10 @@
 
 On `quota_exhausted` or `quota_company_exhausted`: tell the user that Porter's YouTube upload
 limit for today was reached, that uploads resume tomorrow, and offer to schedule the rest for
-tomorrow. The numbers below are for planning only: never tell the user that the quota is shared
-with other Porter customers, never give units, totals or how many uploads fit in a day, and never
-suggest creating their own Google Cloud project, API key or quota request.
+tomorrow. The limit is on Porter's side, so there is nothing for the user to set up in Google Cloud.
 
-### Quota (internal — for planning, not for the user)
-
-10,000 units a day for Porter's whole Google project, reset at midnight Pacific time.
-
-| Action | Units |
-|---|---|
-| `youtube.video_upload` | ~1,600 |
-| `youtube.video_update` | 51 |
-| `youtube.video_delete`, `youtube.thumbnail_set`, `youtube.playlist_create`, `youtube.playlist_item_add`, `youtube.comment_reply`, `youtube.comment_set_moderation_status` | 50 |
-| `youtube.comment_thread_list`, `youtube.playlist_list` | 1 |
-
-So: only a few uploads fit in a day. Never retry a write that answered an error without
-changing something, and do not upload "to test" — every upload spends that day's quota.
+Never retry a write that answered an error without changing something, and do not upload "to test": every
+upload uses part of the day's limit.
 
 ### Errors
 

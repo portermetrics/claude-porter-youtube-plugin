@@ -13,13 +13,13 @@ execute_action(action="youtube.comment_thread_list", account_id=..., params={
 Each item is a thread: `snippet.topLevelComment.id` is the comment you reply to or moderate;
 `replies.comments[]` are its answers (not always all of them).
 
-### Reply (50 units)
+### Reply
 
 `execute_action(action="youtube.comment_reply", params={"parent_id": "<topLevelComment id>", "text": "..."})`.
 The reply is public at once and signed by the channel: show the user the text before sending
 when they did not dictate it word for word. Replies go to top-level comments only.
 
-### Moderate (50 units)
+### Moderate
 
 `execute_action(action="youtube.comment_set_moderation_status", params={"comment_id": "<id>", "moderation_status": "heldForReview"})`
 

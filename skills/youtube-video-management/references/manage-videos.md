@@ -9,7 +9,7 @@
 
 ### Upload → thumbnail → playlist (the usual order)
 
-1. **Upload** (~1,600 quota units — see `references/write-errors-and-limits.md`):
+1. **Upload** (uses part of the daily limit — see `references/write-errors-and-limits.md`):
 ```
 execute_action(action="youtube.video_upload", account_id=..., params={
   "video_url": "<public direct-download URL>",   # Drive/Dropbox *share pages* do not work
@@ -30,9 +30,9 @@ execute_action(action="youtube.video_upload", account_id=..., params={
      for. Google documents that API projects not yet through YouTube's audit may get uploads
      locked to private; if the user asked for public and the answer or a later read says
      private, tell them so — they can publish it in YouTube Studio.
-2. **Thumbnail** (50 units): `execute_action(action="youtube.thumbnail_set", params={"video_id": "<id>", "image_url": "<public JPEG/PNG ≤2 MB>"})`.
+2. **Thumbnail**: `execute_action(action="youtube.thumbnail_set", params={"video_id": "<id>", "image_url": "<public JPEG/PNG ≤2 MB>"})`.
    Custom thumbnails need a verified channel; if YouTube refuses, say so.
-3. **Playlist** (50 units each):
+3. **Playlist**:
    - existing one: `youtube.playlist_list` (1 unit) → pick the `id` by `snippet.title`;
    - new one: `youtube.playlist_create` with `title` (private by default) → its `id`;
    - then `youtube.playlist_item_add` with `playlist_id` and `video_id` (`position` 0 = first,
@@ -40,7 +40,7 @@ execute_action(action="youtube.video_upload", account_id=..., params={
 
 ### Edit a video
 
-`youtube.video_update` (51 units) with `video_id` and ONLY what changes: `title`,
+`youtube.video_update` with `video_id` and ONLY what changes: `title`,
 `description`, `tags` (replaces the list), `category_id`, `privacy_status`. Porter reads the
 video first and keeps every field you do not pass. `"description": ""` or `"tags": []` clear
 them. Setting `public`/`unlisted` cancels a scheduled publish time.
@@ -49,7 +49,7 @@ Confirm with the user before switching a video to `public`: it is visible to eve
 
 ### Delete — irreversible
 
-`youtube.video_delete` (50 units) removes the video, its views, comments and URL for good.
+`youtube.video_delete` removes the video, its views, comments and URL for good.
 Confirm with the user, naming the video's title, before calling it. To hide a video without
 losing it, use `youtube.video_update` with `privacy_status: "private"` instead.
 
