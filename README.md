@@ -16,6 +16,7 @@ Know which videos grow your channel, and publish the next one from the same chat
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `top-videos` and `upload-video`.
 - **Skills:** youtube reporting, youtube audit and youtube video management, and Porter setup with blends, exports and reports.
+- **From Porter's skill gallery:** `youtube-script-writer`, `youtube-transcript-scraper`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
@@ -36,7 +37,7 @@ Claude asks before publishing, spending or deleting. You can keep approval on fo
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin runs no code on your computer and has no hooks. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
 
