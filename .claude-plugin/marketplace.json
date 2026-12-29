@@ -10,7 +10,7 @@
       "name": "porter-youtube",
       "displayName": "YouTube Insights by Porter Metrics",
       "source": "./",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Use YouTube channel analytics to identify which videos attract subscribers. Compare views, watch time and subscribers gained by video.",
       "category": "marketing",
       "tags": [
