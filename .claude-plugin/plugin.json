@@ -1,7 +1,7 @@
 {
   "name": "porter-youtube",
   "displayName": "YouTube Insights by Porter Metrics",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "LicenseRef-Proprietary",
   "description": "Use YouTube channel analytics to identify which videos attract subscribers. Compare views, watch time and subscribers gained by video.",
   "author": {
